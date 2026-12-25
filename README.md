@@ -16,7 +16,7 @@
 
 <sup>*</sup> Corresponding authors: Zhiyong Yang and Qingming Huang
 
-[Overview](#overview) · [Abstract](#abstract) · [Results](#results) · [Quick Example](#quick-example) · [Citation](#citation)
+[Overview](#overview) · [Abstract](#abstract) · [Results](#results) · [Get Started](#get-started) · [Quick Example](#quick-example) · [Citation](#citation)
 
 </div>
 
@@ -89,9 +89,30 @@ Mean ± standard deviation across seeds 0, 1 and 2. Lower is better.
 
 </details>
 
+## Get Started
+
+### Environment
+
+The CPU example was tested with the following versions. CUDA is not required for this example.
+
+| Component | Version |
+| :--- | :--- |
+| Python | 3.13.13 |
+| PyTorch | 2.16.0 |
+| PyTorch Geometric | 2.8.1 |
+| NumPy | 2.5.5 |
+| scikit-learn | 1.10.0 |
+| RDKit | 2026.9.3 |
+
+Install the [dependencies](requirements.txt) from the repository root:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
 ## Quick Example
 
-With the [dependencies](requirements.txt) installed, run [example.py](example.py) from the repository root:
+Run [example.py](example.py):
 
 ```bash
 python example.py
