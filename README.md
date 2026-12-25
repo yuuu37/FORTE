@@ -7,7 +7,7 @@
   <a href="forte/"><img src="https://img.shields.io/badge/Code-PyTorch-e65e29?style=flat-square&labelColor=444444" alt="PyTorch source code"></a>
 </p>
 
-**Accepted at ICLR 2027**
+**✨ ICLR 2027 ✨**
 
 **[Yujie Zhong](https://openreview.net/profile?id=~Yujie_Zhong4)<sup>1</sup> · [Zhiyong Yang](https://openreview.net/profile?id=~Zhiyong_Yang1)<sup>1,*</sup> · [Shilong Bao](https://openreview.net/profile?id=~Shilong_Bao1)<sup>2</sup> · [Zitai Wang](https://openreview.net/profile?id=~Zitai_Wang1)<sup>2</sup> · [Qianqian Xu](https://openreview.net/profile?id=~Qianqian_Xu2)<sup>2</sup> · [Qingming Huang](https://openreview.net/profile?id=~Qingming_Huang2)<sup>1,*</sup>**
 
@@ -31,7 +31,7 @@ PyTorch reference implementation of **FORTE** (First-Order Routing of Teacher Ex
 ## Overview
 
 <p align="center">
-  <img src="assets/overview.png" width="100%" alt="FORTE routes gradients from conformer images, electron density and SMILES into a 2D graph student. The task gradient determines which directions are retained.">
+  <a href="./assets/overview.png"><img src="https://cdn.jsdelivr.net/gh/yuuu37/FORTE@5b7952b63e2e9e3c7e69cf2c4000edfa62c6f2d0/assets/overview.png" width="100%" alt="FORTE routes gradients from conformer images, electron density and SMILES into a 2D graph student. The task gradient determines which directions are retained."></a>
 </p>
 
 > **Figure 1.** Conformer images, electron density and SMILES provide complementary signals during distillation. At inference, only the 2D molecular graph is required.
