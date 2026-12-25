@@ -9,7 +9,7 @@
 
 **✨ ICLR 2027 ✨**
 
-**[Yujie Zhong](https://openreview.net/profile?id=~Yujie_Zhong4)<sup>1</sup> · [Zhiyong Yang](https://openreview.net/profile?id=~Zhiyong_Yang1)<sup>1,*</sup> · [Shilong Bao](https://openreview.net/profile?id=~Shilong_Bao1)<sup>2</sup> · [Zitai Wang](https://openreview.net/profile?id=~Zitai_Wang1)<sup>2</sup> · [Qianqian Xu](https://openreview.net/profile?id=~Qianqian_Xu2)<sup>2</sup> · [Qingming Huang](https://openreview.net/profile?id=~Qingming_Huang2)<sup>1,*</sup>**
+**[Yujie Zhong](https://openreview.net/profile?id=~Yujie_Zhong4)<sup>1</sup> · [Zhiyong Yang](https://openreview.net/profile?id=~Zhiyong_Yang1)<sup>1,&#42;</sup> · [Shilong Bao](https://openreview.net/profile?id=~Shilong_Bao1)<sup>2</sup> · [Zitai Wang](https://openreview.net/profile?id=~Zitai_Wang1)<sup>2</sup> · [Qianqian Xu](https://openreview.net/profile?id=~Qianqian_Xu2)<sup>2</sup> · [Qingming Huang](https://openreview.net/profile?id=~Qingming_Huang2)<sup>1,&#42;</sup>**
 
 <sup>1</sup> School of Computer Science and Technology, University of Chinese Academy of Sciences, Beijing, China<br>
 <sup>2</sup> State Key Laboratory of AI Safety, Institute of Computing Technology, Chinese Academy of Sciences, Beijing, China
