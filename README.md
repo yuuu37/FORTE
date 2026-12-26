@@ -93,8 +93,6 @@ Mean ± standard deviation across seeds 0, 1 and 2. Lower is better.
 
 ### Environment
 
-The CPU example was tested with the following versions. CUDA is not required for this example.
-
 | Component | Version |
 | :--- | :--- |
 | Python | 3.13.13 |
