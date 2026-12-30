@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://openreview.net/forum?id=1HbtexNVt0"><img src="https://img.shields.io/badge/Paper-OpenReview-b83335?style=flat-square&labelColor=444444" alt="Paper on OpenReview"></a>
+  <a href="https://arxiv.org/abs/2612.41916"><img src="https://img.shields.io/badge/arXiv-2612.41916-b31b1b?style=flat-square&labelColor=444444" alt="arXiv:2612.41916"></a>
   <a href="forte/"><img src="https://img.shields.io/badge/Code-PyTorch-e65e29?style=flat-square&labelColor=444444" alt="PyTorch source code"></a>
 </p>
 
