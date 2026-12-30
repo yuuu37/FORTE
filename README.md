@@ -16,7 +16,7 @@
 
 <sup>*</sup> Corresponding authors: Zhiyong Yang and Qingming Huang
 
-**Contact:** <zhongyujie25@mails.ucas.ac.cn>
+Contact: <zhongyujie25@mails.ucas.ac.cn>
 
 [Overview](#overview) · [Abstract](#abstract) · [Results](#results) · [Get Started](#get-started) · [Quick Example](#quick-example) · [Citation](#citation)
 
